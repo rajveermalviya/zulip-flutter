@@ -20,6 +20,7 @@
 		B378A5012F45B08F0031EFA1 /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = B378A4FA2F45B08F0031EFA1 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 		B3B0975730610ED8005B0B8E /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3B0975630610ED8005B0B8E /* SceneDelegate.swift */; };
 		B3C086B42FA237E1001ACFDD /* NotificationTapEventListener.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C086B32FA237E1001ACFDD /* NotificationTapEventListener.swift */; };
+		B3C086B62FA237E1001ACFDD /* NotificationHostApi.swift in Sources */ = {isa = PBXBuildFile; fileRef = B3C086B52FA237E1001ACFDD /* NotificationHostApi.swift */; };
 		B3D425322F6D40C200F9AE69 /* IosNative.g.swift in Sources */ = {isa = PBXBuildFile; fileRef = B340EB372F5B092B007AD309 /* IosNative.g.swift */; };
 		B3D425332F6D40C200F9AE69 /* IosNativeHostApi.swift in Sources */ = {isa = PBXBuildFile; fileRef = B32717682F6C49E5007682B1 /* IosNativeHostApi.swift */; };
 		F311C174AF9C005CE4AADD72 /* Pods_Runner.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3EAE3F3F518B95B7BFEB4FE7 /* Pods_Runner.framework */; };
@@ -96,6 +97,7 @@
 		B3AF53A72CA20BD10039801D /* Zulip.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; name = Zulip.xcconfig; path = Flutter/Zulip.xcconfig; sourceTree = "<group>"; };
 		B3B0975630610ED8005B0B8E /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
 		B3C086B32FA237E1001ACFDD /* NotificationTapEventListener.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationTapEventListener.swift; sourceTree = "<group>"; };
+		B3C086B52FA237E1001ACFDD /* NotificationHostApi.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NotificationHostApi.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -222,6 +224,7 @@
 				74858FAE1ED2DC5600515810 /* AppDelegate.swift */,
 				B3B0975630610ED8005B0B8E /* SceneDelegate.swift */,
 				B3C086B32FA237E1001ACFDD /* NotificationTapEventListener.swift */,
+				B3C086B52FA237E1001ACFDD /* NotificationHostApi.swift */,
 				B32717682F6C49E5007682B1 /* IosNativeHostApi.swift */,
 				B34E9F082D776BEB0009AED2 /* Notifications.g.swift */,
 				74858FAD1ED2DC5600515810 /* Runner-Bridging-Header.h */,
@@ -583,6 +586,7 @@
 				B340EB382F5B092B007AD309 /* IosNative.g.swift in Sources */,
 				B32717692F6C49E5007682B1 /* IosNativeHostApi.swift in Sources */,
 				B3C086B42FA237E1001ACFDD /* NotificationTapEventListener.swift in Sources */,
+				B3C086B62FA237E1001ACFDD /* NotificationHostApi.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
